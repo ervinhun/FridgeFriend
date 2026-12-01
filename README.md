@@ -31,12 +31,13 @@ FridgeFriend is a cross-platform, multi-user fridge/freezer inventory app. It le
 
 ## Repository layout
 
-This repo is the parent project. `App/` and `Backend/` are git submodules, each pointing at its own repository so the client and the API can be developed, versioned and reviewed independently.
+This repo is the parent project. `App/`, `Backend/` and `Documents/` are git submodules, each pointing at its own repository so the client and the API can be developed, versioned and reviewed independently.
 
 | Folder | Contents | Repository |
 |---|---|---|
 | [`App/`](App/) | Flutter client application | [ervinhun/App](https://github.com/ervinhun/App) |
 | [`Backend/`](Backend/) | Backend API | [ervinhun/Backend](https://github.com/ervinhun/Backend) |
+| [`Documents/`](Documents/) | Privacy policy and other legal documents | [ervinhun/FridgeFriend-documents](https://github.com/ervinhun/FridgeFriend-documents) |
 | [`.github/`](.github/) | CI/CD workflows and code owners | — |
 
 ### Cloning
