@@ -4,3 +4,6 @@
 [submodule "Backend"]
 	path = Backend
 	url = git@github.com:ervinhun/Backend.git
+[submodule "Documents"]
+	path = Documents
+	url = git@github.com:ervinhun/FridgeFriend-documents.git
